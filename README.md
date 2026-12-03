@@ -1,2 +1,2 @@
-# IT111-JavaScript-Loops-and-Arrays
+# IT111-js-loops-mini-store
 JavaScript Loops and Arrays
